@@ -1,0 +1,16 @@
+GÖREVLENDİRME - iPHONE KURULUMU
+
+Bu paket, yüklediğiniz GÖREVLENDİRME.html uygulamasını iPhone ana ekranına
+eklenebilir web uygulaması (PWA) haline getirir.
+
+ÖNEMLİ: iPhone'a uygulama simgesiyle eklemek için paketin tamamı HTTPS destekleyen
+bir web alanında yayımlanmalıdır. ZIP'i doğrudan açmak yeterli değildir.
+
+1. ZIP içeriğinin tamamını HTTPS web barındırma alanına yükleyin.
+2. iPhone'da Safari ile sitenin adresini açın.
+3. Paylaş düğmesine dokunun.
+4. "Ana Ekrana Ekle" seçeneğini seçin ve Ekle'ye dokunun.
+
+Bu paket App Store imzalı IPA değildir. App Store veya doğrudan IPA kurulumu için
+Apple Developer hesabı ve Xcode ile imzalama gerekir. Excel/PDF gibi harici
+kütüphaneler internet bağlantısı isteyebilir. Veriler cihazdaki tarayıcıda saklanır.
